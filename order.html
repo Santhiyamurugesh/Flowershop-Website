@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: sans-serif;
+}
+html{
+    scroll-behavior:smooth;
+}
+ body{
+    background-color:khaki;
+}
+section {
+    height: 100vh;
+    width: 100%;
+}
+section nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    right: 0;
+    left: 0;
+    background-color:aquamarine;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    position: relative;
+    bottom: 8px;
+    
+
+}
+section nav #logo img{
+    width: 100px;
+    height: 70px;
+    cursor: pointer;
+    margin: 10px 0;
+
+}
+section nav ul{
+    list-style: none;
+}
+section nav ul li{
+    display: inline-block;
+    margin: 0 15px;
+}
+section nav ul li a{
+    text-decoration: none;
+    color:darkred;
+    font-weight: 500;
+    font-size: 17px;
+}
+ 
+section nav ul li a:hover{
+    color:blue;
+}
+section nav #icon i{
+    font-size: 18px;
+    color:darkred;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: 0.3s;
+}
+section nav #icon i:hover{
+    color:deeppink ;
+}
+#title {
+    text-align: center;
+    margin: 30px 0;
+    position: relative;
+
+    
+}
+
+
+.order-container {
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+    
+}
+
+.order-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.order-form input,
+.order-form textarea,
+.order-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius:5px
+}
+    </style>
+</head>
+<body>
+    <section id="Order">
+        <nav>
+            <div id="logo"><img src="./logo.jpeg" alt=""></div>
+            <ul>
+                <li><a href="./flowershop.html">Home</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+            </ul>
+
+            <div id="icon">
+                  <i id="ab1" class="fa-solid fa-magnifying-glass"></i>
+                  <i id="ab2" class="fa-solid fa-heart"></i>
+                  <i id="ab3" class="fa-solid fa-cart-shopping"></i>
+            </div>
+        </nav>
+
+        <div id="main3">
+        <h2 id="title">Place Your Order</h2>
+    
+        <div class="order-container">
+      <form class="order-form">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+          <label for="address">Delivery Address</label>
+          <textarea id="address" placeholder="Enter your full address" required></textarea>
+
+          <label for="product">Flower Product</label>
+          <select id="product" required>
+              <option value="">Select a product</option>
+              <option value="Red Roses">Red Roses Bouquet - ₹499</option>
+              <option value="White Lilies">White Lily Bouquet - ₹599</option>
+              <option value="Sunflowers">Sunflower Bunch - ₹399</option>
+              <option value="Pink Roses">Pink Roses - ₹449</option>
+          </select>
+
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" min="1" value="1" required>
+
+          <label for="payment">Payment Method</label>
+          <select id="payment" required>
+              <option value="COD">Cash on Delivery</option>
+              <option value="UPI">UPI</option>
+              <option value="NetBanking">Net Banking</option>
+          </select>
+
+          <button type="submit" class="btn">Place Order</button>
+      </form>
+  </div>
+        </div>
+     </section> 
+
+</body>
+</html>

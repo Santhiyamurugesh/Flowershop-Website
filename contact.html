@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Shop</title>
+  <style>
+    body{
+         background-color:khaki;
+    }
+  
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    background:aquamarine;
+    color:white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: darkred;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    text-decoration: underline;
+}
+
+
+.contact-section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 32px;
+    color:navy;
+    margin-bottom: 10px;
+}
+
+.contact-intro {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.contact-info, .contact-form {
+    flex: 1;
+    min-width: 280px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contact-info h3,
+.contact-form h3 {
+    color: darkred;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #444;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background:rgb(116, 106, 9);
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    /* transition: 0.3s; */
+}
+
+.contact-form button:hover {
+    background: #d13780;
+}
+
+
+  </style>
+</head>
+<body>
+
+   
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="./flowershop.html">Home</a></li>
+            <li><a href="./order.html">Order</a></li>
+        </ul>
+    </nav>
+
+   
+    <section class="contact-section">
+        <h2>Contact Us</h2>
+        <p class="contact-intro">
+            We’re here to help you make every moment beautiful with fresh flowers.
+            Reach out to us for orders, custom bouquets, or any questions!
+        </p>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>Our Details</h3>
+                <p><strong>Address:</strong> 42 Flower Street, Chennai, India</p>
+                <p><strong>Phone:</strong> +91 98765 43210</p>
+                <p><strong>Email:</strong> support@blossomstore.com</p>
+                <p><strong>Working Hours:</strong> 9:00 AM - 8:00 PM</p>
+            </div>
+
+            <form class="contact-form">
+                <h3>Send Us a Message</h3>
+
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+    </section>
+
+</body>
+</html>
